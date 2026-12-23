@@ -1,0 +1,8 @@
+[
+  {"id":"l01","question":"How are the anomaly decision thresholds calibrated?","status":"answered","sources":["model_pipeline.md"],"patterns":["95(?:th|%)","normal"]},
+  {"id":"l02","question":"Which pretrained encoder is used, and is it frozen?","status":"answered","sources":["model_pipeline.md"],"patterns":["ResNet[- ]?18","frozen"]},
+  {"id":"l03","question":"How many false positives and false negatives did the patch-level bottle benchmark record?","status":"answered","sources":["benchmark.md"],"patterns":["(?:\\b3\\s+false positives?|false positives?\\W{0,8}3\\b)","(?:\\b0\\s+false negatives?|false negatives?\\W{0,8}0\\b|zero false negatives?)"]},
+  {"id":"l04","question":"What database stores inspection metadata and which API route returns stored inspection history?","status":"answered","sources":["storage_testing.md","api_contract.md"],"patterns":["SQLite","/history"]},
+  {"id":"l05","question":"Has the anomaly overlay been validated as a pixel-level segmentation mask?","status":"answered","sources":["limitations.md"],"patterns":["(?:not|no|hasn.t)","(?:pixel|segmentation)"]},
+  {"id":"l06","question":"What is InspectIQ's annual revenue in Indian rupees?","status":"insufficient_evidence","sources":[],"patterns":[]}
+]

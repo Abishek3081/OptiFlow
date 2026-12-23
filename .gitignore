@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+artifacts/
+*.onnx
+*.npz
+reports/
+*.pt
+*.pth
+*.npy
+.env
+.env.*
